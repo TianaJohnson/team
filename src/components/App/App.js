@@ -1,7 +1,6 @@
-// import logo from './vs-logo-frontshift.svg';
 import './App.css';
 import Main from '../Main/MainContent';
-import Header from '../Header/Header';
+import Header from '../Header/HeaderMain';
 
 function App() {
   return (

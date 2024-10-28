@@ -1,9 +1,11 @@
 import React from 'react';
 
-const Nav = () => (
-    <div className='nav-nar'>
-        This will be navigation
-    </div>
+const NavBar = () => (
+  <div className="main-content">
+    <p>
+      Navigation
+    </p>
+  </div>
 );
 
-export default Nav;
+export default NavBar;

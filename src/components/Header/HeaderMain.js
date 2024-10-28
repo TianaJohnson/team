@@ -1,7 +1,6 @@
 import React from 'react';
- import Logo from '../../VersusLogo1.svg';
+ import Logo from '../../logowhiteshadow.svg';
 import Nav from '../Nav/NavBar';
-import './Header.css';
 
 const Header = () => (
     <div className='header'>
