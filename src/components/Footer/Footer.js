@@ -1,11 +1,11 @@
 import React from 'react';
 
-const Home = () => (
+const Footer = () => (
   <div>
     <p>
-      Home
+      Footer
     </p>
   </div>
 );
 
-export default Home;
+export default Footer;
