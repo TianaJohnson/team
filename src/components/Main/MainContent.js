@@ -1,11 +1,10 @@
-import React from 'react';
 
-const Main = () => (
-  <div className="main-content">
-    <p>
-      Main
-    </p>
-  </div>
-);
+const MainContent = () => {
+  return (
+    <div className="main">
+      <p>MainContent</p>
+    </div>
+  )
+}
 
-export default Main;
+export default MainContent

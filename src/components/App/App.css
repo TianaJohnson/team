@@ -3,21 +3,42 @@
   background-color: #282c34;
 }
 
-/* @media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-} */
-
-.App-link {
-  color: #61dafb;
+.header {
+  min-height: 50px;
+  background-color: #ffff;
+  display: flex;
+  flex-direction: row;
 }
 
-/* @keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+.main {
+  background-color: bisque;
+  height: 100vh;
+}
+
+footer {
+  min-height: 50px;
+  background-color: aquamarine;
+}
+
+img {
+  width: 100%;
+}
+
+.nav-bar {
+  height: 50px;
+}
+
+.nav-list {
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+  list-style-type: none;
+
+  li {
+    margin: 10px;
   }
-  to {
-    transform: rotate(360deg);
-  }
-} */
+}
+
+.image-container {
+  display: flex;
+}
