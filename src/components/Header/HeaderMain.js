@@ -3,9 +3,9 @@ import Logo from '../../VersusLogo1.svg';
 
 const Header = () => (
     <header className='header'>
-        <div className='image-container'>
-            <img src={Logo} className="header-logo" alt="logo" />
-        </div>
+        <h1 className='image-container'>
+            <img src={Logo} className="header-logo" alt="Versus Race Team" />
+        </h1>
         <div className='nav-bar'>
             <ul className="nav-list">
                 <li>Versus?</li>

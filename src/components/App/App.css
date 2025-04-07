@@ -1,18 +1,19 @@
-.App {
-  text-align: center;
+.main {
   background-color: #282c34;
+  min-height: 75vh;
+  padding: 20px;
+}
+
+p {
+  margin: 0;
 }
 
 .header {
-  min-height: 50px;
+  min-height: 40px;
   background-color: #ffff;
   display: flex;
   flex-direction: row;
-}
-
-.main {
-  background-color: bisque;
-  height: 100vh;
+  justify-content: space-between;
 }
 
 footer {
@@ -26,6 +27,7 @@ img {
 
 .nav-bar {
   height: 50px;
+  margin-top: 50px;
 }
 
 .nav-list {
@@ -41,4 +43,21 @@ img {
 
 .image-container {
   display: flex;
+}
+
+/* .hex {
+  height: 180px;
+  
+  aspect-ratio: 1/cos(30deg);
+  clip-path: polygon(50% -50%,100% 50%,50% 150%,0 50%);
+  background: linear-gradient(-45deg,#CD8C52,#5E9FA3);
+} */
+
+.hex-alt {
+  height: 190px;
+  
+  aspect-ratio: cos(30deg);
+  /* notice how I simply switched the x/y from the previous polygon, easy! */
+  clip-path: polygon(-50% 50%,50% 100%,150% 50%,50% 0);
+  background: linear-gradient(45deg,#A7DBD8,#C7F464);
 }
