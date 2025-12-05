@@ -1,0 +1,28 @@
+$versus-pink: #eb23a8;
+$versus-purple: #8c23eb;
+$versus-orange: #eb4326;
+$versus-blue: #4287f5;
+$versus-yellow: #ded831;
+$versus-celeste: #37db91;
+$versus-gray: #282c34;
+
+p {
+  margin: 0;
+}
+
+footer {
+  min-height: 100px;
+  background-color: $versus-celeste;
+}
+
+.icon {
+  width: 3rem;
+  color: black;
+  margin: 1rem;
+}
+
+.Social-media {
+  display: flex;
+  flex-direction: column;
+  padding-block: 1rem;
+}

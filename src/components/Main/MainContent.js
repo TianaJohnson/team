@@ -1,12 +1,18 @@
+import "./MainContent.scss";
+import Img from "../../assets/IMG_4523.jpg"
 
-const MainContent = () => {
+const MainContentBlock = () => {
   return (
     <div className="main">
-    <div class="hex"></div>
-    <div class="hex-alt"></div>
-      <p>MainContent</p>
+      <div className="main__content">
+        <h2 className="main_header">Versus Cycling Collective</h2>
+        <p>{/* {text} */}</p>
+      </div>
+      <div className="main__image">
+        <img src={Img} alt="versus race team group" />
+      </div>
     </div>
-  )
-}
+  );
+};
 
-export default MainContent
+export default MainContentBlock;

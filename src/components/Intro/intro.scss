@@ -1,0 +1,27 @@
+.intro {
+  display: flex;
+  justify-content: center;
+  background-color: #b042f5;
+  color: yellow;
+
+  @media (min-width: 767px) {
+    padding-inline: 5rem;
+  }
+  @media (min-width: 1100px) {
+    padding-inline: 7rem;
+  }
+
+  img {
+    width: 100%;
+  }
+
+  .intro__content {
+    padding-block: 20px;
+    padding-inline: 20px;
+  }
+
+  .intro__image {
+    padding-block: 20px;
+    padding-inline: 20px;
+  }
+}
