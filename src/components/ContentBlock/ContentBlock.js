@@ -1,5 +1,5 @@
 import "./ContentBlock.scss";
-import Img from "../../assets/IMG_4523.jpg"
+// import worm from "../../assets/IMG_4523.jpg"
 
 const ContentBlock = (props) => {
   return (
