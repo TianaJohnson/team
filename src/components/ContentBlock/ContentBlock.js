@@ -1,12 +1,15 @@
 import "./ContentBlock.scss";
-// import worm from "../../assets/IMG_4523.jpg"
+
 
 const ContentBlock = (props) => {
   return (
-    <div className="Content__Block">
-      <div className="main__content">
-        <h2 className="main_header">Versus Cycling Collective</h2>
-        <p>{props.header}</p>
+    <div className={`Content__Block background--${props.color}`}>
+      <div className="text_container">
+        <h2 className="main_header">{props.header}</h2>
+        <p>{props.text}</p>
+      </div>
+      <div className={`image-container ${props.order}`}>
+        <img src={props.image} alt="alt"/>
       </div>
     </div>
   );

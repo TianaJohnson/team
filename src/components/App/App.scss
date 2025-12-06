@@ -5,12 +5,20 @@ $versus-blue: #4287f5;
 $versus-yellow: #ded831;
 $versus-celeste: #37db91;
 $versus-gray: #282c34;
+$versus-white: #FFFFFF;
+
+.App {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
 
 p {
   margin: 0;
 }
 
 footer {
+  align-items: end;
   min-height: 100px;
   background-color: $versus-celeste;
 }
@@ -25,4 +33,19 @@ footer {
   display: flex;
   flex-direction: column;
   padding-block: 1rem;
+}
+
+.background--pink {
+  background: $versus-pink;
+  color: $versus-yellow;
+}
+
+.background--celeste {
+  background: #37db91;
+  color: $versus-purple;
+}
+
+.background--purple {
+  background: #8c23eb;
+  color: $versus-celeste;
 }

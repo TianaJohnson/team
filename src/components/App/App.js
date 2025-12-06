@@ -1,17 +1,32 @@
-import './App.scss';
-import Intro from '../Intro/intro';
-import Main from '../Main/MainContent';
-import Header from '../Header/HeaderMain';
-import Block from '../ContentBlock/ContentBlock';
-import Footer from '../Footer/Footer';
+import "./App.scss";
+import Header from "../Header/HeaderMain";
+import Nav from "../Nav/Nav";
+import Block from "../ContentBlock/ContentBlock";
+import Footer from "../Footer/Footer";
+import TeamPhoto from "../../assets/vsacf.svg";
+import RiderImage from "../../assets/julia.svg";
 
 function App() {
   return (
     <div className="App">
       <Header />
-      <Intro />
-      <Main />
-      <Block header="Content Block"/>
+      <Nav/>
+      <Block
+        header="Content Block"
+        text="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
+        image={TeamPhoto}
+        alt="team photo"
+        color="purple"
+        order="left"
+      />
+      <Block
+        header="Second Block"
+        text="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
+        image={RiderImage}
+        alt="team photo"
+        color="pink"
+        order="right"
+      />
       <Footer />
     </div>
   );

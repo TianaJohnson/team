@@ -3,9 +3,11 @@ import "./Nav.scss";
 const Nav = () => {
   return (
     <div className="nav_bar">
-        <ul>
-            <li className="about">About</li>
-        </ul>
+      <ul className="nav-list">
+        <li className="nav_item about"><a href="#">About</a></li>
+        <li className="nav_item events">Events</li>
+        <li className="nav_item donate">Donate</li>
+      </ul>
     </div>
   );
 };
