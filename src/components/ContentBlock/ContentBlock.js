@@ -5,7 +5,7 @@ const ContentBlock = (props) => {
   return (
     <div className={`Content__Block background--${props.color}`}>
       <div className="text_container">
-        <h2 className="main_header">{props.header}</h2>
+        <h2 className="main_header luckiest-guy-regular">{props.header}</h2>
         <p>{props.text}</p>
       </div>
       <div className={`image-container ${props.order}`}>

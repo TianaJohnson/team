@@ -1,27 +1,27 @@
 .header {
 
-  .nav-bar {
+  & .nav_bar {
     height: 50px;
   }
 
-  .nav-list {
-    display: flex;
-    justify-content: center;
-    flex-direction: row;
-    list-style-type: none;
-    padding-inline-start: 0;
+//  & .nav-list {
+//     display: flex;
+//     justify-content: space-between;
+//     flex-direction: row;
+//     list-style-type: none;
+//     padding-inline-start: 0;
 
-    li {
-      margin: 10px;
-    }
-  }
+//     li {
+//       margin: 10px;
+//     }
+//   }
 
-  .image-container {
-    display: flex;
-  }
+  // .image-container {
+  //   display: flex;
+  // }
 
-  .header-logo-alt {
-    width: auto;
-    display: flex;
-  }
+  // .header-logo-alt {
+  //   width: auto;
+  //   display: flex;
+  // }
 }
