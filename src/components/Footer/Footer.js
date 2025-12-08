@@ -15,7 +15,6 @@ const Footer = () => {
           <Nav />
           <img src={Tire} alt="tire" />
           <p>
-            {" "}
             Versus Cycling Collective is a 5o1c3 Registered in the State of
             Minnesota
           </p>
