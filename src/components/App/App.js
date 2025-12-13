@@ -3,8 +3,8 @@ import Header from "../Header/HeaderMain";
 import Nav from "../Nav/Nav";
 import Block from "../ContentBlock/ContentBlock";
 import Footer from "../Footer/Footer";
-import TeamPhoto from "../../assets/vsacf.svg";
-import RiderImage from "../../assets/julia.svg";
+import TeamPhoto from "../../assets/versusteamride.svg";
+import RiderImage from "../../assets/juliaupdated.svg";
 
 function App() {
   return (

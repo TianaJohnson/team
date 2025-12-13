@@ -1,7 +1,7 @@
-import Logo from "../../VersusLogo1.svg";
+import Logo from "../../assets/VersusLogo.svg";
 import Social from "../../components/Social/Socials";
 import Nav from "../../components/Nav/Nav";
-import Tire from "../../assets/tire1.svg";
+import Tire from "../../assets/tire.svg";
 import "./Footer.scss";
 
 const Footer = () => {

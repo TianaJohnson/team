@@ -1,4 +1,4 @@
-import Logo from "../../letterhead.svg";
+import Logo from "../../assets/letterhead.svg";
 import "./HeaderMain.scss";
 import Nav from "../Nav/Nav";
 
