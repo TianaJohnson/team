@@ -1,29 +1,8 @@
 .header {
-  & .nav_bar {
-    height: 50px;
-    position: absolute;
-  }
-
-  & .nav-list {
-    position: absolute;
-    top: -100px;
-    display: flex;
-    justify-content: space-between;
-    flex-direction: row;
-    list-style-type: none;
-    padding-inline-start: 0;
-
-    li {
-      margin: 10px;
-    }
-  }
-
-  .image-container {
-    display: flex;
-  }
-
-  .header-logo-alt {
-    width: auto;
-    display: flex;
+  margin-block: -0.02rem;
+  img {
+    width: 100%;
+    height: auto;
+    display: block;
   }
 }
