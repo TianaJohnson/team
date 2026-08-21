@@ -1,22 +1,23 @@
 {
   "files": {
-    "main.css": "/static/css/main.38433688.css",
-    "main.js": "/static/js/main.ea066fac.js",
-    "static/js/453.76f3e41b.chunk.js": "/static/js/453.76f3e41b.chunk.js",
-    "static/media/julia.svg": "/static/media/julia.7b2be3b652728db3a34d4ad5ae7f4908.svg",
-    "static/media/letterhead.svg": "/static/media/letterhead.bca3832691acb6f8bfc99d281e3c0e60.svg",
-    "static/media/vsacf.svg": "/static/media/vsacf.a3417489c7b788f59f7dea3f8747c3c8.svg",
-    "static/media/VersusLogo1.svg": "/static/media/VersusLogo1.6c3b33135e5828e2ce9b4c356fc9657c.svg",
-    "static/media/tire1.svg": "/static/media/tire1.ccbbdc5257e7d82ec61c830121ae6eef.svg",
-    "static/media/instagram.svg": "/static/media/instagram.a580d3f1cc3f3113a0428720e3bafa5c.svg",
-    "index.html": "/index.html",
-    "static/media/facebook.svg": "/static/media/facebook.118e063dcd080bf1da71b77a2a4c1aea.svg",
-    "main.38433688.css.map": "/static/css/main.38433688.css.map",
-    "main.ea066fac.js.map": "/static/js/main.ea066fac.js.map",
-    "453.76f3e41b.chunk.js.map": "/static/js/453.76f3e41b.chunk.js.map"
+    "main.css": "/team/static/css/main.b0c504bf.css",
+    "main.js": "/team/static/js/main.f9cf5c9a.js",
+    "static/js/453.6c8c6aa1.chunk.js": "/team/static/js/453.6c8c6aa1.chunk.js",
+    "static/media/juliaupdated.svg": "/team/static/media/juliaupdated.79752a3b4a0faf6b13b0f741ef8edf13.svg",
+    "static/media/versusteamride.svg": "/team/static/media/versusteamride.740855efc24ed1f04a2d01bea966dc12.svg",
+    "static/media/letterhead.svg": "/team/static/media/letterhead.d87155deeb5c8bbd25390760219dbc08.svg",
+    "static/media/Versuslogos.svg": "/team/static/media/Versuslogos.adf9aeb34bde7583d5f789d61cb5ac41.svg",
+    "static/media/VersusLogo.svg": "/team/static/media/VersusLogo.18e01f7c32325b89134a0d0b1d903779.svg",
+    "static/media/tire.svg": "/team/static/media/tire.907f7b1d37c067b2cb225d6f65781833.svg",
+    "static/media/instagram.svg": "/team/static/media/instagram.a580d3f1cc3f3113a0428720e3bafa5c.svg",
+    "index.html": "/team/index.html",
+    "static/media/facebook.svg": "/team/static/media/facebook.118e063dcd080bf1da71b77a2a4c1aea.svg",
+    "main.b0c504bf.css.map": "/team/static/css/main.b0c504bf.css.map",
+    "main.f9cf5c9a.js.map": "/team/static/js/main.f9cf5c9a.js.map",
+    "453.6c8c6aa1.chunk.js.map": "/team/static/js/453.6c8c6aa1.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.38433688.css",
-    "static/js/main.ea066fac.js"
+    "static/css/main.b0c504bf.css",
+    "static/js/main.f9cf5c9a.js"
   ]
 }
