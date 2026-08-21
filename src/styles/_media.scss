@@ -1,0 +1,51 @@
+// _media.scss
+
+$sm: 32em;
+$md: 48em;
+$nine-sixty: 60rem;
+$lg: 64em;
+$xl: 80em;
+$xxl: 100em;
+$college-menu: 78.125em;
+
+@mixin sm {
+  @media (min-width: $sm) {
+    @content;
+  }
+}
+
+@mixin md {
+  @media (min-width: $md) {
+    @content;
+  }
+}
+
+@mixin nine-sixty {
+  @media (min-width: $nine-sixty) {
+    @content;
+  }
+}
+
+@mixin lg {
+  @media (min-width: $lg) {
+    @content;
+  }
+}
+
+@mixin xl {
+  @media (min-width: $xl) {
+    @content;
+  }
+}
+
+@mixin xxl {
+  @media (min-width: $xxl) {
+    @content;
+  }
+}
+
+@mixin college-menu {
+  @media (min-width: $college-menu) {
+    @content;
+  }
+}

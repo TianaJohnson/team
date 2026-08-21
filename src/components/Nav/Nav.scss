@@ -1,7 +1,15 @@
+@use "../../styles/media" as *;
+
 .nav_bar {
   position: relative;
   align-content: center;
-  top: -3.5rem;
+  top: -2.6rem;
+  font-size: 15px;;
+
+  @include md {
+    // background-color: #0fa;
+    top: -3rem;
+  }
 
   ul {
     padding: 0;
