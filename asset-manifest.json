@@ -1,23 +1,23 @@
 {
   "files": {
-    "main.css": "/team/static/css/main.b0c504bf.css",
-    "main.js": "/team/static/js/main.f9cf5c9a.js",
-    "static/js/453.6c8c6aa1.chunk.js": "/team/static/js/453.6c8c6aa1.chunk.js",
-    "static/media/juliaupdated.svg": "/team/static/media/juliaupdated.79752a3b4a0faf6b13b0f741ef8edf13.svg",
-    "static/media/versusteamride.svg": "/team/static/media/versusteamride.740855efc24ed1f04a2d01bea966dc12.svg",
-    "static/media/letterhead.svg": "/team/static/media/letterhead.d87155deeb5c8bbd25390760219dbc08.svg",
-    "static/media/Versuslogos.svg": "/team/static/media/Versuslogos.adf9aeb34bde7583d5f789d61cb5ac41.svg",
-    "static/media/VersusLogo.svg": "/team/static/media/VersusLogo.18e01f7c32325b89134a0d0b1d903779.svg",
-    "static/media/tire.svg": "/team/static/media/tire.907f7b1d37c067b2cb225d6f65781833.svg",
-    "static/media/instagram.svg": "/team/static/media/instagram.a580d3f1cc3f3113a0428720e3bafa5c.svg",
-    "index.html": "/team/index.html",
-    "static/media/facebook.svg": "/team/static/media/facebook.118e063dcd080bf1da71b77a2a4c1aea.svg",
-    "main.b0c504bf.css.map": "/team/static/css/main.b0c504bf.css.map",
-    "main.f9cf5c9a.js.map": "/team/static/js/main.f9cf5c9a.js.map",
-    "453.6c8c6aa1.chunk.js.map": "/team/static/js/453.6c8c6aa1.chunk.js.map"
+    "main.css": "/static/css/main.b0c504bf.css",
+    "main.js": "/static/js/main.45618ea8.js",
+    "static/js/453.6c8c6aa1.chunk.js": "/static/js/453.6c8c6aa1.chunk.js",
+    "static/media/juliaupdated.svg": "/static/media/juliaupdated.79752a3b4a0faf6b13b0f741ef8edf13.svg",
+    "static/media/versusteamride.svg": "/static/media/versusteamride.740855efc24ed1f04a2d01bea966dc12.svg",
+    "static/media/letterhead.svg": "/static/media/letterhead.d87155deeb5c8bbd25390760219dbc08.svg",
+    "static/media/Versuslogos.svg": "/static/media/Versuslogos.adf9aeb34bde7583d5f789d61cb5ac41.svg",
+    "static/media/VersusLogo.svg": "/static/media/VersusLogo.18e01f7c32325b89134a0d0b1d903779.svg",
+    "static/media/tire.svg": "/static/media/tire.907f7b1d37c067b2cb225d6f65781833.svg",
+    "static/media/instagram.svg": "/static/media/instagram.a580d3f1cc3f3113a0428720e3bafa5c.svg",
+    "index.html": "/index.html",
+    "static/media/facebook.svg": "/static/media/facebook.118e063dcd080bf1da71b77a2a4c1aea.svg",
+    "main.b0c504bf.css.map": "/static/css/main.b0c504bf.css.map",
+    "main.45618ea8.js.map": "/static/js/main.45618ea8.js.map",
+    "453.6c8c6aa1.chunk.js.map": "/static/js/453.6c8c6aa1.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.b0c504bf.css",
-    "static/js/main.f9cf5c9a.js"
+    "static/js/main.45618ea8.js"
   ]
 }
