@@ -1,16 +1,15 @@
-import "./App.scss";
+// import "./Landing.scss";
 import Header from "../Header/HeaderMain";
-import Sponsors from "../Sponsors/sponsors";
 import Block from "../Block/Block";
 import Footer from "../Footer/Footer";
 import Marquee from "../Marquee/Marquee";
 import TeamPhoto from "../../assets/versusteamride.svg";
 import RiderImage from "../../assets/juliaupdated.svg";
 
-function App() {
+const Landing = () => {
   return (
-    <div className="App">
-      <Marquee/>
+    <div className="Landing_page">
+      <Marquee />
       <Header />
       <Block
         header="What we are about"
@@ -29,10 +28,10 @@ function App() {
         order="right"
         id="about"
       />
-      <Sponsors/>
       <Footer />
     </div>
   );
-}
+};
 
-export default App;
+export default Landing;
+
