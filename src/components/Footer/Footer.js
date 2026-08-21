@@ -1,6 +1,6 @@
 import Logo from "../../assets/VersusLogo.svg";
 import Social from "../../components/Social/Socials";
-import Nav from "../../components/Nav/Nav";
+// import Nav from "../../components/Nav/Nav";
 import Tire from "../../assets/tire.svg";
 import "./Footer.scss";
 

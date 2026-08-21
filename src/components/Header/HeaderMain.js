@@ -1,4 +1,4 @@
-import Logo from "../../assets/letterhead.svg";
+import Logo from "../../assets/letterhead.webp";
 import Nav from "../Nav/Nav";
 import "./HeaderMain.scss";
 
@@ -8,7 +8,6 @@ const Header = () => (
       src={Logo}
       alt="Versus Race Team"
       decoding="async"
-      loading="lazy"
     />
     <Nav />
   </header>
