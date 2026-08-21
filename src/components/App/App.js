@@ -1,7 +1,8 @@
 import "./App.scss";
 import Header from "../Header/HeaderMain";
-import Nav from "../Nav/Nav";
-import Block from "../ContentBlock/ContentBlock";
+// import Nav from "../Nav/Nav";
+import Sponsors from "../Sponsors/sponsors";
+import Block from "../Block/Block";
 import Footer from "../Footer/Footer";
 import Marquee from "../Marquee/Marquee";
 import TeamPhoto from "../../assets/versusteamride.svg";
@@ -12,7 +13,7 @@ function App() {
     <div className="App">
       <Marquee/>
       <Header />
-      <Nav />
+      {/* <Nav /> */}
       <Block
         header="What we are about"
         text="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
@@ -28,7 +29,9 @@ function App() {
         alt="team photo"
         color="pink"
         order="right"
+        id="about"
       />
+      <Sponsors/>
       <Footer />
     </div>
   );

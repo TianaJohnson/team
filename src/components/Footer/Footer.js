@@ -12,7 +12,6 @@ const Footer = () => {
           <img src={Logo} alt="Versus Race Team" />
         </div>
         <div className="footer-info">
-          <Nav />
           <img src={Tire} alt="tire" />
           <p>
             Versus Cycling Collective is a 5o1c3 Registered in the State of

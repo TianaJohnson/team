@@ -1,4 +1,5 @@
 import Logo from "../../assets/letterhead.svg";
+import Nav from "../Nav/Nav";
 import "./HeaderMain.scss";
 
 const Header = () => (
@@ -9,6 +10,7 @@ const Header = () => (
       decoding="async"
       loading="lazy"
     />
+    <Nav />
   </header>
 );
 

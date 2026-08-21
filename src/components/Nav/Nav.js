@@ -3,13 +3,19 @@ import "./Nav.scss";
 const Nav = () => {
   return (
     <div className="nav_bar">
-      <ul className="nav-list passion-one-regular">
-        <li className="nav_item about">
-          <a href="#">About</a>
-        </li>
-        <li className="nav_item events">Events</li>
-        <li className="nav_item donate">Donate</li>
-      </ul>
+      <div className="nav_container">
+        <ul className="nav-list passion-one-regular">
+          <li className="nav_item about">
+            <a href="#about">About</a>
+          </li>
+          <li className="nav_item events">
+            <a href="#events">Events</a>
+          </li>
+          <li className="nav_item donate">
+            <a href="#support">Support</a>
+          </li>
+        </ul>
+      </div>
     </div>
   );
 };

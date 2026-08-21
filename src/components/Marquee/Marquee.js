@@ -3,7 +3,7 @@ import "./Marquee.scss";
 export default function Marquee({
   children = "VSCX4 Weekend October 16th-18th!",
 }) {
-  const copies = Array.from({ length: 10 });
+  const copies = Array.from({ length: 20 });
 
   const group = copies.map((_, index) => (
     <span
