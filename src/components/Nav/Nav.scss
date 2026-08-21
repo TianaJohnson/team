@@ -2,25 +2,78 @@
 
 .nav_bar {
   position: relative;
-  align-content: center;
-  top: -2.6rem;
-  font-size: 15px;;
+  top: -2.5rem;
+  font-size: 30px;
 
-  @include md {
-    // background-color: #0fa;
-    top: -3rem;
+  width: 100%;
+
+  transition:
+    background-color 0.3s ease,
+    padding 0.3s ease;
+
+  .hamburger {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    width: 32px;
+    height: 24px;
+
+    padding: 0;
+    margin-left: 20px;
+
+    border: 0;
+    background: none;
+    cursor: pointer;
+
+    position: relative;
+    z-index: 2;
+
+    span {
+      display: block;
+      width: 100%;
+      height: 3px;
+
+      background-color: rgb(68, 17, 88);
+
+      transition:
+        transform 0.3s ease,
+        opacity 0.3s ease,
+        background-color 0.3s ease;
+    }
+
+    &.open {
+      span {
+        background-color: #fff;
+      }
+
+      span:nth-child(1) {
+        transform: translateY(10.5px) rotate(45deg);
+      }
+
+      span:nth-child(2) {
+        opacity: 0;
+      }
+
+      span:nth-child(3) {
+        transform: translateY(-10.5px) rotate(-45deg);
+      }
+    }
   }
 
   ul {
     padding: 0;
     margin: 0;
-    display: flex;
+
+    display: none;
+    flex-direction: column;
+    align-items: center;
     justify-content: center;
   }
 
   li {
     list-style-type: none;
-    margin-inline: 10px;
+    margin: 10px 0;
   }
 
   a {
@@ -33,6 +86,7 @@
 
     &:hover {
       color: #b20ddf;
+
       text-shadow:
         0 0 7px #fff,
         0 0 10px #fff,
@@ -42,6 +96,46 @@
         0 0 92px #0fa,
         0 0 102px #0fa,
         0 0 151px #0fa;
+    }
+  }
+
+  &--open {
+    background-color: rgb(68, 17, 88);
+    padding: 1rem 0 2rem;
+    margin-top: 10px;
+
+    ul {
+      display: flex;
+    }
+
+    a {
+      color: #fff;
+    }
+  }
+
+  @include md {
+    top: -3rem;
+    font-size: 35px;
+
+    background-color: transparent;
+    padding: 0;
+
+    .hamburger {
+      display: none;
+    }
+
+    ul {
+      display: flex;
+      flex-direction: row;
+      justify-content: center;
+    }
+
+    li {
+      margin-inline: 20px;
+    }
+
+    a {
+      color: rgb(68, 17, 88);
     }
   }
 }

@@ -1,5 +1,16 @@
+@use "../../styles/media" as *;
+
 .header {
-  margin-bottom: -2.5rem;
+  margin-bottom: -1.6rem;
+
+  &:has(.nav_bar--open) {
+    margin-bottom: -2.5rem;
+  }
+
+  @include md {
+    margin-bottom: -2.5rem;
+  }
+
   img {
     width: 100%;
     height: auto;

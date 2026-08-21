@@ -1,12 +1,24 @@
+@use "../../styles/media" as *;
+
 .marquee {
   display: flex;
   flex-direction: row;
   width: 100%;
   background: yellow;
-  padding: 20px 0 15px;
-  font-size: 30px;
+  padding: 10px 0 5px;
+  font-size: 15px;
   font-weight: bold;
   overflow: hidden;
+
+  @include sm {
+    padding: 15px 0 10px;
+    font-size: 20px;
+  }
+
+  @include md {
+    padding: 20px 0 15px;
+    font-size: 30px;
+  }
 
   .marquee__text {
     display: block;
