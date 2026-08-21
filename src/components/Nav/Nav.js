@@ -10,7 +10,7 @@ const Nav = () => {
             <a href="#about">About</a>
           </li>
           <li className="nav_item events">
-            <a href="#events">Events</a>
+            <Link to="/Events">Events</Link>
           </li>
           <li className="nav_item donate">
             <a href="#support">Support</a>

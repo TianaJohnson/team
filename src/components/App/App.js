@@ -9,9 +9,9 @@ function App() {
      <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/Events" element={<Events />} />
-        <Route path="/fundraiser" element={<Fundraiser />} />
+        {/* <Route path="/fundraiser" element={<Fundraiser />} />
         <Route path="/history" element={<History />} />
-        <Route path="/contact" element={<Contact />} />
+        <Route path="/contact" element={<Contact />} /> */}
       </Routes>
     </div>
   );

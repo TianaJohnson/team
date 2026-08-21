@@ -1,10 +1,10 @@
 // import "./Landing.scss";
-import Header from "../Header/HeaderMain";
-import Block from "../Block/Block";
-import Footer from "../Footer/Footer";
-import Marquee from "../Marquee/Marquee";
-import TeamPhoto from "../../assets/versusteamride.svg";
-import RiderImage from "../../assets/juliaupdated.svg";
+import Header from "../components/Header/HeaderMain";
+import Block from "../components/Block/Block";
+import Footer from "../components/Footer/Footer";
+import Marquee from "../components/Marquee/Marquee";
+import TeamPhoto from "../assets/versusteamride.svg";
+import RiderImage from "../assets/juliaupdated.svg";
 
 const Landing = () => {
   return (
