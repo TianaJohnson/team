@@ -3,8 +3,8 @@ import Header from "../components/Header/HeaderMain";
 import Block from "../components/Block/Block";
 import Footer from "../components/Footer/Footer";
 import Marquee from "../components/Marquee/Marquee";
-import TeamPhoto from "../assets/versusteamride.svg";
-import RiderImage from "../assets/juliaupdated.svg";
+import TeamPhoto from "../assets/versusteamride.webp";
+import RiderImage from "../assets/juliaupdated.webp";
 
 const Landing = () => {
   return (

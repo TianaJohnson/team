@@ -10,37 +10,21 @@
   position: relative;
   flex-direction: column;
 
+  @include md {
+    padding-inline: 5rem;
+  }
+
   @include lg {
+    padding-inline: 7rem;
     padding-block: 4rem;
     gap: 4rem;
+    flex-direction: row;
 
-    & .text_container {
-      width: 50%;
+    & .right {
+      order: 1;
     }
-
-    & .image-container {
-      width: 50%;
-    }
-
-    & .left::before {
-      content: "";
-      position: absolute;
-      border: 4px solid #37db91;
-      box-sizing: border-box;
-      transform: translate(-20px, -20px);
-      width: calc(100% - 5px);
-      height: 100%;
-      z-index: -1;
-    }
-
-    & .right::before {
-      content: "";
-      position: absolute;
-      border: 4px solid #ded831;
-      box-sizing: border-box;
-      transform: translate(20px, 20px);
-      width: calc(100% + 5px);
-      height: 100%;
+    & .left {
+      order: -1;
     }
   }
 
@@ -53,6 +37,12 @@
     width: calc(100% - 35px);
     height: calc(100% - 5px);
     z-index: -1;
+    @include lg {
+      border: 4px solid #37db91;
+      transform: translate(-25px, -25px);
+      width: calc(100% - 25px);
+      height: 100%;
+    }
   }
 
   & .right::before {
@@ -63,6 +53,19 @@
     transform: translate(7px, 7px);
     width: calc(100% - 30px);
     height: 100%;
+    @include lg {
+      border: 4px solid #ded831;
+      transform: translate(20px, 20px);
+      width: calc(100% - 25px);
+      height: 100%;
+    }
+  }
+
+  & .text_container {
+    width: 100%;
+    @include lg {
+      width: 50%;
+    }
   }
 
   & .image-container {
@@ -72,19 +75,35 @@
     height: 100%;
     margin: 0;
     padding-bottom: 0;
-    // width: 50%;
+    width: 100%;
     z-index: 1;
+
+    @include lg {
+      width: 50%;
+    }
   }
 
-  @media (min-width: 1250px) {
-    padding-inline: 7rem;
-    flex-direction: row;
+  .image-container {
+    position: relative;
+    width: 100%;
+    max-width: 600px;
+    aspect-ratio: 4 / 3;
 
-    & .right {
-      order: 1;
+    @include lg {
+      width: 50%;
+      max-width: 600px;
     }
-    & .left {
-      order: -1;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
     }
+  }
+
+  img {
+    width: 100%;
+    aspect-ratio: 4/3;
   }
 }
