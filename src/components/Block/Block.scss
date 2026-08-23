@@ -1,7 +1,7 @@
 @use "../../styles/media" as *;
 
 .Content__Block {
-  padding-block: 2rem;
+  padding-block: 3rem 4rem;
   padding-inline: 1rem;
   display: flex;
   gap: 2rem;
@@ -10,14 +10,19 @@
   position: relative;
   flex-direction: column;
 
-  @include md {
+  @include sm {
+    padding-block: 5rem;
     padding-inline: 5rem;
   }
 
+  @include md {
+     padding-inline: 10rem;
+  }
+
   @include lg {
-    padding-inline: 7rem;
+    padding-inline: 5rem;
     padding-block: 4rem;
-    gap: 4rem;
+    gap: 5rem;
     flex-direction: row;
 
     & .right {
@@ -26,6 +31,10 @@
     & .left {
       order: -1;
     }
+  }
+
+  @include xxl {
+    padding-inline: 15rem;
   }
 
   & .left::before {
@@ -102,8 +111,16 @@
     }
   }
 
+  .main_header {
+    margin-top: 0;
+  }
+
   img {
     width: 100%;
     aspect-ratio: 4/3;
+  }
+
+  p {
+    font-size:larger;
   }
 }

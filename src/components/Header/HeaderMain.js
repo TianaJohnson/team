@@ -1,5 +1,4 @@
 import Logo from "../../assets/letterhead.webp";
-import Nav from "../Nav/Nav";
 import "./HeaderMain.scss";
 
 const Header = () => (
@@ -9,7 +8,6 @@ const Header = () => (
       alt="Versus Race Team"
       decoding="async"
     />
-    <Nav />
   </header>
 );
 

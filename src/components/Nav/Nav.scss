@@ -2,8 +2,11 @@
 
 .nav_bar {
   position: relative;
-  top: -2.5rem;
+  // top: -2.5rem;
   font-size: 30px;
+  background-color: $versus-celeste;
+  padding-block: 1rem;
+  
 
   width: 100%;
 
@@ -34,7 +37,7 @@
       width: 100%;
       height: 3px;
 
-      background-color: rgb(68, 17, 88);
+      background-color: $versus-purple;
 
       transition:
         transform 0.3s ease,
@@ -44,7 +47,7 @@
 
     &.open {
       span {
-        background-color: #fff;
+        background-color: $versus-purple;
       }
 
       span:nth-child(1) {
@@ -78,7 +81,7 @@
 
   a {
     text-decoration: none;
-    color: rgb(68, 17, 88);
+    color: $versus-blue;
 
     transition:
       color 0.9s ease,
@@ -100,7 +103,7 @@
   }
 
   &--open {
-    background-color: rgb(68, 17, 88);
+    background-color: $versus-celeste;
     padding: 1rem 0 2rem;
     margin-top: 10px;
 
@@ -109,12 +112,12 @@
     }
 
     a {
-      color: #fff;
+      color: $versus-purple;
     }
   }
 
   @include md {
-    top: -4rem;
+    // top: -4rem;
     font-size: 35px;
 
     background-color: transparent;
